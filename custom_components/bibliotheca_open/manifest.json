@@ -8,7 +8,7 @@
   "iot_class": "cloud_polling",
   "issue_tracker": "https://github.com/BAERnado/ha_bibliotheca-open/issues",
   "requirements": [
-    "bibliotheca-open-client@git+https://github.com/BAERnado/bibliotheca-open-client.git@53df917"
+    "bibliotheca-open-client-essen@git+https://github.com/benzman/bibliotheca-open-client.git@9508d11"
   ],
-  "version": "0.5.1"
+  "version": "0.5.2"
 }
