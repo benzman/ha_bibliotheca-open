@@ -10,5 +10,5 @@
   "requirements": [
     "bibliotheca-open-client-essen@git+https://github.com/benzman/bibliotheca-open-client.git@9508d11"
   ],
-  "version": "0.5.2"
+  "version": "0.5.3"
 }
